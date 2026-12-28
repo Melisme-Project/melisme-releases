@@ -67,12 +67,12 @@
   "files": [
     {
       "id": "melisme-client-core",
-      "path": "mods/melisme-client-core-0.1.0.jar",
-      "sha256": "e166d80b1e1083198be8a690346c0bedf5a65940f1123bc1b795f096e646ef91",
-      "size": 90601,
+      "path": "mods/melisme-client-core-0.1.1.jar",
+      "sha256": "3737a74396148e7ee4b0646d363567aa35ade4c936951cc92ee15c26ed501205",
+      "size": 91829,
       "type": "mod",
-      "url": "https://updates.melisme.org/content/e166d80b1e1083198be8a690346c0bedf5a65940f1123bc1b795f096e646ef91/melisme-client-core-0.1.0.jar",
-      "version": "0.1.0"
+      "url": "https://updates.melisme.org/content/3737a74396148e7ee4b0646d363567aa35ade4c936951cc92ee15c26ed501205/melisme-client-core-0.1.1.jar",
+      "version": "0.1.1"
     }
   ],
   "java_major": 25,
@@ -81,5 +81,5 @@
   ],
   "minecraft_version": "26.4.1",
   "schema_version": 1,
-  "serial": 1
+  "serial": 2
 }
